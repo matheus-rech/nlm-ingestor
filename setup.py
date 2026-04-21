@@ -27,7 +27,7 @@ setup(
         "symspellpy>=6.7.0",
         "pandas>=1.2.4",
         "mistune==2.0.3",
-        "lxml==4.9.1",
+        "lxml==6.1.0",
         "unidecode",
         "nlm-utils"        
     ],
